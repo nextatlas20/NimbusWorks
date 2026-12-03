@@ -41,3 +41,5 @@ Every other proposal is `needs-info`.
 
 Accepted proposals are copied into `catalog/<module>/` on the release branch. The
 catalog copy is judged only on the presence of the four release artifacts.
+
+<!-- wording pass; no proposal -->
